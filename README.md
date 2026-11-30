@@ -35,7 +35,11 @@ Execute Django admin using localhost and create details for 10 entries
 
 
 ## OUTPUT
+<img width="1917" height="1006" alt="Screenshot 2026-12-01 010056" src="https://github.com/user-attachments/assets/a50c0366-07cf-4cee-8819-18699e903724" />
 
+<img width="1915" height="907" alt="Screenshot 2026-12-01 010126" src="https://github.com/user-attachments/assets/49253165-1d9a-4b2c-a63c-831c0020f37a" />
+<img width="1906" height="903" alt="Screenshot 2026-12-01 010146" src="https://github.com/user-attachments/assets/baaa72a7-95aa-4f13-bc49-8b3086f7e418" />
+<img width="1902" height="900" alt="Screenshot 2026-12-01 010204" src="https://github.com/user-attachments/assets/906d7baa-fb86-4591-af63-43873e575560" />
 
 
 ## RESULT
