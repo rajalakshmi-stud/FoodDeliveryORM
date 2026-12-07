@@ -31,7 +31,8 @@ class Restaurant(models.Model):
     location = models.CharField(max_length=100)
     cuisine = models.CharField(max_length=100)
     rating = models.FloatField()
-    cost_for_two = models.IntegerField()# admin.py
+    cost_for_two = models.IntegerField()
+    # admin.py
 
 from django.contrib import admin
 from .models import Restaurant
